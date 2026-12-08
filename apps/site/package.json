@@ -11,27 +11,27 @@
     "og-image": "node og/render.ts"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "7.3.7",
-    "@astrojs/react": "7.1.7",
-    "@astrojs/rss": "4.0.19",
-    "@astrojs/sitemap": "3.7.4",
-    "@fontsource/atkinson-hyperlegible": "5.3.0",
-    "@fontsource/pixelify-sans": "5.3.0",
-    "astro": "7.4.13",
+    "@astrojs/markdown-remark": "7.3.10",
+    "@astrojs/react": "7.1.9",
+    "@astrojs/rss": "4.0.20",
+    "@astrojs/sitemap": "3.7.7",
+    "@fontsource/atkinson-hyperlegible": "5.3.1",
+    "@fontsource/pixelify-sans": "5.3.1",
+    "astro": "7.4.14",
     "game": "workspace:*",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@axe-core/playwright": "4.14.0",
-    "@playwright/test": "1.65.0",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
     "@types/hast": "3.0.5",
     "@types/node": "22.20.5",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "typescript": "6.0.3",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   }
 }
